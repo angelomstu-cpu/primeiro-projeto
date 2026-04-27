@@ -1,0 +1,21 @@
+﻿{
+    "name":  "primeiro-projeto",
+    "version":  "1.0.0",
+    "description":  "",
+    "main":  "index.js",
+    "scripts":  {
+                    "scraper":  "node scraper.js",
+                    "bot":  "node bot.js",
+                    "claude":  "claude",
+                    "test":  "node hello.js"
+                },
+    "keywords":  [
+
+                 ],
+    "author":  "",
+    "license":  "ISC",
+    "type":  "commonjs",
+    "dependencies":  {
+                         "playwright":  "^1.59.1"
+                     }
+}
